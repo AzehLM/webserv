@@ -459,6 +459,7 @@ void	EventLoop::handleClientEvent(int clientFd, uint32_t ev) {
 				modifyEpoll(clientFd, EPOLLOUT);
 			}
 
+			
 			// if (ev & (EPOLLERR | EPOLLHUP | EPOLLRDHUP)) {
 			// 	if (ev & EPOLLERR) {
 			// 		std::cerr << RED "EPOLLERR - fd[" << clientFd << "]" RESET << std::endl;
